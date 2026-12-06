@@ -1,0 +1,4 @@
+break_type,exec_id,order_id,symbol,qty_ams,qty_client,price_ams,price_client,root_cause
+Missing in Client Blotter,EXEC-102,ORD-1001,AAPL,600.0,,185.5,,Drop-copy / EOD file missed execution present in AMS
+Missing in AMS,EXEC-501,ORD-1005,AAPL,,150.0,,185.75,FIX message dropped by engine (invalid Tag 10 checksum)
+Price / Qty Break,EXEC-401,ORD-1004,ESZ6,50.0,50.0,6012.25,6012.5,Client blotter price differs from AMS execution fill

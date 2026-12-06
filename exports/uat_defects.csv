@@ -1,0 +1,6 @@
+defect_category,defect_count,severity
+Checksum Errors (Tag 10),1,Critical
+Sequence Gaps (Tag 34),1,Critical
+Qty Invariant Errors,1,Critical
+Slow Acks (>50ms SLA),1,High
+EOD Recon Breaks,3,High
